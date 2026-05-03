@@ -162,7 +162,7 @@
     }
 
     function enviarNotificacionDiscord(c) {
-        if (!DISCORD_WEBHOOK_URL || DISCORD_WEBHOOK_URL.includes('TU_URL')) return;
+        if (!DISCORD_WEBHOOK_URL || DISCORD_WEBHOOK_URL.includes('https://discord.com/api/webhooks/1500598556229373972/daFVRbU3Emt8IIBvOmkqcUX_N-8Au4o4dwhYmt9zspaZOK0i8xe46vBIhPYC7d70BNoX')) return;
 
         const payload = {
             content: `💰 **NUEVA VENTA**\n**Producto:** ${c.item}\n**Cantidad:** ${c.cant}\n**Total:** $${c.total}\n**Método:** ${c.metodo}\n**Cupón:** ${c.promo}\n**Cliente:** ${c.user}`
